@@ -1,0 +1,7 @@
+{
+  "server_instances": [
+    { "name": "server_1001", "status": "running" },
+    { "name": "server_1002", "status": "offline" },
+    { "name": "server_1003", "status": "running" }
+  ]
+}
